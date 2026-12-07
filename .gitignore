@@ -25,3 +25,4 @@ data/demo/photos/
 # Evaluation outputs (CSV, checkpoints, figures); the evaluation scripts stay tracked
 eval/**/results/
 eval/regression/
+photos/
